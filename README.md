@@ -22,11 +22,19 @@ The root `vercel.json` sets the static output directory, trailing-slash behavior
 
 ## Forms
 
-Both the contact and testimonial forms submit to the supplied Formspree endpoint, `https://formspree.io/f/xzerjdyv`. Confirm the Formspree form is active and that its recipient email is verified in Formspree.
+The contact form submits to the Formspree endpoint `https://formspree.io/f/xzerjdyv`. Testimonial submissions use the Senja form at `https://senja.io/p/charandzins/r/testimonials`, embedded on the Testimonials page. The embedded form loads only when that page is opened; a link is available if the embed does not load.
 
 ## Testimonials
 
-The two mock entries in `public/testimonials.js` are drafts (`published: false`) and are not displayed. The testimonial cards and homepage ticker stay hidden until at least three entries have `published: true`. Formspree collects submissions but does not publish them to the static site; review submissions, update the entries in `public/testimonials.js`, and let the next Vercel deployment publish them. Once three or more are published, the cards and ticker appear automatically.
+The Senja form collects the contributor's testimonial in Senja. It does not automatically sync submissions to this static website. To review and publish a testimonial:
+
+1. Open the Testimonials page on the website, or share the [Senja testimonial form](https://senja.io/p/charandzins/r/testimonials) directly with a client.
+2. The client submits their testimonial through Senja. If the embedded form is unavailable, they can open the same form in a new tab.
+3. Review the submission in Senja and confirm you have permission to publish it.
+4. Add the approved review to `public/testimonials.js`. Use `q` for the testimonial text, `n` for the contributor's name, and `r` for their role/company. You can also add `l` for a profile URL and `p` for a profile-photo URL. Set `published: true`.
+5. Commit and push the update so Vercel deploys it. The review will then appear on the site.
+
+The testimonial cards and homepage ticker remain hidden until at least three entries in `public/testimonials.js` have `published: true`. The two existing sample entries are drafts (`published: false`); replace them with real, approved testimonials before publishing.
 
 ## SEO after deployment
 
