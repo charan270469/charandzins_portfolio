@@ -140,12 +140,12 @@ nav.open .links{display:flex}.links a.on{background:#ff6a0022}
 .tc .st{color:var(--ac);letter-spacing:3px;font-size:14px}.tc q{display:block;margin:12px 0 18px;line-height:1.65;color:var(--tx);quotes:none;font-size:15px}
 .tc .who{display:flex;gap:12px;align-items:center}.tc .av{width:40px;height:40px;border-radius:50%;background:var(--ac);color:#000;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:13px}
 .tc small{color:var(--mut);display:block;font-size:12px}
-.tform h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:30px;margin-bottom:6px}
+.tform{text-align:center;margin-top:24px}.tform h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:30px;margin-bottom:6px}.senja-home{max-width:1000px;margin:26px auto 0}.senja-home[hidden]{display:none!important}.senja-live{max-width:1000px;margin:0 auto 24px}.senja-status{margin:8px 0 0;text-align:center;color:var(--mut);font-size:13px}
 .fm{display:grid;gap:12px;text-align:left;max-width:560px;margin:0 auto}
 .fm input,.fm textarea,.fm select{background:#0a0a0a;border:1px solid var(--line);border-radius:14px;color:var(--tx);padding:13px 16px;font:inherit;font-size:14px;outline:0;transition:.2s;width:100%}
 .fm input:focus,.fm textarea:focus,.fm select:focus{border-color:var(--ac);box-shadow:0 0 0 3px #ff6a0026}
 .fm button{justify-self:start}.fmsg{font-size:13px;color:var(--mut);min-height:18px}.fmsg.ok{color:#7ddc8a}.fmsg.err{color:#ff8a6b}
-.senja-embed{max-width:760px;margin:0 auto}.senja-embed iframe{display:block;width:100%;height:480px;border:0}.senja-fallback{margin:12px 0 0;text-align:center;color:var(--mut);font-size:13px}.senja-fallback a{color:var(--ac)}
+
 @media(max-width:980px){.burger{display:flex}.ind{display:none}
 .links{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;border-radius:20px;background:#0c0c0cf5;padding:8px}
 nav.open .links{display:flex}.links a.on{background:#ff6a0022}}
@@ -155,18 +155,10 @@ nav.open .links{display:flex}.links a.on{background:#ff6a0022}}
 .hs{text-align:center}.hs b{display:block;font-weight:700;font-size:clamp(34px,4.2vw,52px);line-height:1;color:var(--tx);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .hs span{display:block;margin-top:8px;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
 .dg{display:inline-block;height:1em;overflow:hidden;vertical-align:top}.dg .col{display:flex;flex-direction:column;transition:transform 2s cubic-bezier(.12,.7,.2,1)}.dg .col i{display:block;height:1em;line-height:1;font-style:normal}
-.mq{overflow:hidden;margin:26px -20px 0;padding:6px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mqt{display:flex;gap:14px;width:max-content;animation:mqs 45s linear infinite}.mq:hover .mqt{animation-play-state:paused}
-@keyframes mqs{to{transform:translateX(-50%)}}
-.mi{flex:0 0 300px;display:block;text-decoration:none;color:var(--tx);background:#0e0e0ecc;border:1px solid var(--line);border-radius:18px;padding:16px 18px;transition:.3s}
-.mi:hover{border-color:#ff6a0088;transform:translateY(-3px)}
-.mi q{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;quotes:none;font-size:13.5px;line-height:1.5;color:var(--tx);margin-bottom:10px;min-height:40px}
-.mi b{font-size:13px;font-weight:600;display:block}.mi small{font-size:11.5px;color:var(--mut)}
 .tc .av img{width:100%;height:100%;border-radius:50%;object-fit:cover}.tc b a{color:inherit;text-decoration:none}.tc b a:hover{color:var(--ac)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.file{display:grid;gap:6px;font-size:13px;color:var(--mut)}
 .fm input[type=file]{padding:10px 12px;font-size:12.5px}
 @media(max-width:860px){.hstats{justify-content:flex-start;gap:28px}.two{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.mqt{animation:none}}
 
 #ld{position:fixed;inset:0;z-index:99999;background:#0b0502;display:flex;align-items:center;justify-content:center;transition:opacity .55s,visibility .55s}
 #ld.out{opacity:0;visibility:hidden}body.ld{overflow:hidden}
@@ -185,7 +177,6 @@ nav.open .links{display:flex}.links a.on{background:#ff6a0022}}
 .dg .col{display:flex;flex-direction:column;transition:transform 2s cubic-bezier(.12,.7,.2,1)}
 .dg .col i{display:block;height:var(--h);line-height:var(--h);font-style:normal}
 .pl{display:block;height:var(--h);line-height:var(--h)}
-.mqt{gap:0}.mi{margin-right:14px}
 .hs b.num span{margin:0;font-size:inherit;font-weight:inherit;letter-spacing:inherit;text-transform:none;color:inherit}
 .hs span{font-size:14px}.hstats{gap:48px}
 
@@ -346,7 +337,7 @@ h1.ph{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(34px,
    <h1>Hi, I’m <span class="serif">Charan.</span><span class="sub">Freelance Graphic Designer · Brand Identity · UI/UX · Hyderabad</span></h1>
    <p class="lead">I craft premium brand identities, logos, social media design and UI/UX for startups and ambitious brands - clean, considered and unforgettable.</p>
    <div class="row"><a class="btn vw" href="/work">View Work</a><a class="btn ghost dv" href="https://saicharandev.netlify.app/" target="_blank" rel="noopener">Dev Portfolio ↗</a></div><div class="hstats"><div class="hs"><b class="num">50+</b><span>Clients</span></div><div class="hs"><b class="num">3+</b><span>Years</span></div><div class="hs"><b class="num">10+</b><span>Internships</span></div></div></div></div>
- <div class="mq" id="mq" aria-label="Testimonials"><div class="mqt" id="mqt"></div></div>
+ <div class="senja-home" id="senja-home-widget" hidden><div class="senja-embed" data-id="c2674b47-8598-4e92-9ca9-7151ecbbdf76" data-mode="shadow" data-lazyload="false" style="display:block;width:100%"></div><p class="senja-status" id="senja-home-status" aria-live="polite"></p></div>
  <div id="about"><h2 style="margin-top:56px">About <span class="serif">me</span></h2>
  <div class="about"><div class="panel aph"><img id="aphoto" data-ph src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div>
  <div class="abody"><div class="panel"><p class="ab">I’m Sai Charan, also known as Charandzins, a freelance graphic and UI/UX designer from Hyderabad. I started with logos and social posts for small brands, and over 3+ years that grew into branding, packaging and interface work for 50+ clients.</p>
@@ -366,9 +357,10 @@ h1.ph{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(34px,
 <section class="page" id="p-experience"><h2>Design <span class="serif">experience</span></h2><p class="p-sub">Design internships and freelance experience across brand identity, social media design, packaging and UI/UX for startups and agencies.</p><div class="road" id="road"></div></section>
 <section class="page on" id="p-detail"><div class="dhead"><h1 id="dt" class="ph">Anibook Website</h1><button class="backb" onclick="go('work')">← Back</button></div><div class="meta" id="dm"><span class="tag t1">UI/UX</span><span class="tag t2">Web Design</span><span class="tag t2">UX Flow</span><span class="tag t2">Responsive</span></div><p class="p-sub" id="dd">🎬 Anibook is your anime event companion, like BookMyShow but exclusively for anime. Discover, book and experience screenings on a platform built for true fans.</p><div id="dl"></div><div class="dgrid" id="dg"><div class="card tp" style="aspect-ratio:1.3335"><img src="/img/anibook-ui-ux-design-1.webp" alt="Anibook Website, UI/UX design by Charandzins, image 1" loading="lazy" decoding="async"></div><div class="card" style="aspect-ratio:1.3318"><img src="/img/anibook-ui-ux-design-2.webp" alt="Anibook Website, UI/UX design by Charandzins, image 2" loading="lazy" decoding="async"></div><div class="card" style="aspect-ratio:1.3315"><img src="/img/anibook-ui-ux-design-3.webp" alt="Anibook Website, UI/UX design by Charandzins, image 3" loading="lazy" decoding="async"></div><div class="card tp" style="aspect-ratio:0.531"><img src="/img/anibook-ui-ux-design-4.webp" alt="Anibook Website, UI/UX design by Charandzins, image 4" loading="lazy" decoding="async"></div><div class="card tp" style="aspect-ratio:0.5307"><img src="/img/anibook-ui-ux-design-5.webp" alt="Anibook Website, UI/UX design by Charandzins, image 5" loading="lazy" decoding="async"></div><div class="card tp" style="aspect-ratio:0.531"><img src="/img/anibook-ui-ux-design-6.webp" alt="Anibook Website, UI/UX design by Charandzins, image 6" loading="lazy" decoding="async"></div></div></section>
 
-<section class="page" id="p-testimonials"><h2>Client <span class="serif">testimonials</span></h2><p class="p-sub">Client testimonials will appear here after at least three have been reviewed and published.</p>
-<div class="tgrid" id="tg"></div>
-<div class="panel tform"><h3>Leave a testimonial</h3><p class="p-sub" style="margin-bottom:16px">Worked with me? Share a few lines. I review every submission before it goes live.</p><div class="senja-embed"><iframe id="senja-collector-iframe" title="Senja testimonial form" data-src="https://senja.io/p/charandzins/r/testimonials?mode=embed&amp;nostyle=true" width="100%" height="480" frameborder="0" scrolling="no" allow="camera;microphone"></iframe></div><p class="senja-fallback" id="senja-status" aria-live="polite"></p><p class="senja-fallback">Having trouble with the embedded form? <a href="https://senja.io/p/charandzins/r/testimonials" target="_blank" rel="noopener">Open the testimonial form in a new tab.</a></p></div></section>
+<section class="page" id="p-testimonials"><h2>Client <span class="serif">testimonials</span></h2><p class="p-sub">A few kind words from clients I have worked with.</p>
+<div class="senja-live"><div class="senja-embed senja-testimonial-widget" data-id="1a1530eb-db52-4ed9-b89a-0de307273616" data-mode="shadow" data-lazyload="false" style="display:block;width:100%"></div><p class="senja-status" id="senja-widget-status" aria-live="polite"></p></div>
+<div class="panel tform"><h3>Worked with me?</h3><p class="p-sub" style="margin-bottom:16px">I would love to hear about your experience.</p><a class="btn" href="https://senja.io/p/charandzins/r/testimonials" target="_blank" rel="noopener">Leave a testimonial</a></div>
+</section>
 <section class="page" id="p-contact"><div class="panel contact"><span class="tag">AVAILABLE FOR PROJECTS</span>
  <h2>Let’s build something <span class="serif">unforgettable.</span></h2>
  <p class="p-sub" style="margin:0 auto 22px">Hire a freelance graphic designer and UI/UX designer in Hyderabad, working remotely with startups worldwide. Tell me about your brand, logo, social media or UI/UX project.</p>
@@ -452,15 +444,13 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a|
  if(!t)return;e.preventDefault();go(t)});
 addEventListener("popstate",route);
 const FS_CONTACT="https://formspree.io/f/xzerjdyv";
-// Testimonial data is shared in /testimonials.js; only published reviews are rendered.
+// The homepage scrolling widget is gated by locally approved testimonials.
 const TES=window.CHARANDZINS_TESTIMONIALS;
-// Approved entries can also carry l (profile link) and p (photo url).
-const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const APPROVED=TES.filter(t=>t.published===true),MIN_TESTIMONIALS=3;
-function tes(){const ready=APPROVED.length>=MIN_TESTIMONIALS;$("#tg").innerHTML=ready?APPROVED.map(t=>`<div class="tc"><q>${esc(t.q)}</q><div class="who"><div class="av">${t.p?`<img src="${esc(t.p)}" alt="">`:esc(t.n.split(" ").map(w=>w[0]).slice(0,2).join(""))}</div><div><b>${t.l?`<a href="${esc(t.l)}" target="_blank" rel="noopener">${esc(t.n)}</a>`:esc(t.n)}</b><small>${esc(t.r)}</small></div></div></div>`).join(""):"";mq()}
-function loadSenjaForm(){const iframe=$("#senja-collector-iframe");if(!iframe||iframe.dataset.loading==="true")return;iframe.dataset.loading="true";iframe.src=iframe.dataset.src;const script=document.createElement("script");script.src="https://widget.senja.io/js/iframeResizer.min.js";script.onload=()=>window.iFrameResize({log:false,checkOrigin:false},"#senja-collector-iframe");script.onerror=()=>{$("#senja-status").textContent="The embedded form could not load its resize helper. You can still use the link below."};document.head.appendChild(script)}
-function mq(){const m=$("#mqt"),wrap=$("#mq");if(!m||!wrap)return;if(APPROVED.length<MIN_TESTIMONIALS){m.innerHTML="";wrap.style.display="none";return}wrap.style.display="";const one=APPROVED.map(t=>`<a class="mi" href="#testimonials"><q>${esc(t.q)}</q><b>${esc(t.n)}</b><small>${esc(t.r)}</small></a>`).join(""),k=Math.max(1,Math.ceil(innerWidth*1.1/(APPROVED.length*314))),h=one.repeat(k);m.innerHTML=h+h;m.style.animationDuration=(APPROVED.length*k*314/45)+"s"}
-addEventListener("resize",mq);
+function tes(){loadSenjaHomeWidget()}
+function loadSenjaWidget(widget,status){if(!widget||widget.dataset.loading==="true")return;widget.dataset.loading="true";const script=document.createElement("script");script.src="https://widget.senja.io/widget/"+widget.dataset.id+"/platform.js";script.async=true;script.onerror=()=>{widget.dataset.loading="false";if(status)status.textContent="The testimonial widget could not load. Please try again later."};document.head.appendChild(script)}
+function loadSenjaHomeWidget(){const section=$("#senja-home-widget");if(!section)return;const ready=APPROVED.length>=MIN_TESTIMONIALS&&$("#p-home").classList.contains("on");section.hidden=!ready;if(ready)loadSenjaWidget(section.querySelector(".senja-embed"),$("#senja-home-status"))}
+function loadSenjaTestimonials(){loadSenjaWidget(document.querySelector(".senja-testimonial-widget"),$("#senja-widget-status"))}
 async function send(url,fd,form,msg,okText){const m=$(msg);m.className="fmsg";
  if(fd.get("_gotcha"))return;fd.delete("_gotcha");
  const ph=fd.get("photo");if(ph&&!ph.size)fd.delete("photo");else if(ph&&ph.size>4e6){m.className="fmsg err";m.textContent="Photo is too large (max 4 MB).";return}
@@ -503,7 +493,7 @@ function route(){const wasHome=$("#p-home").classList.contains("on"),h=curTok(),
  document.querySelectorAll(".page").forEach(e=>e.classList.toggle("on",e.id==="p-"+page));
  document.querySelectorAll(".links a,.bnav a").forEach(a=>a.classList.toggle("on",a.dataset.p===key));
  $("#nav").classList.remove("open");
- if(page==="work"){filters();grid()}if(page==="experience")exp();if(page==="testimonials"){tes();loadSenjaForm()}if(isP)detail(h);
+ if(page==="work"){filters();grid()}if(page==="experience")exp();if(page==="testimonials")loadSenjaTestimonials();if(page==="home")tes();if(isP)detail(h);
  if(h==="about"){if(!wasHome)scrollTo(0,0);setTimeout(()=>smoothTo($("#about").getBoundingClientRect().top+scrollY-84),wasHome?0:150)}else if(h==="home"&&wasHome&&scrollY>5)smoothTo(0);else scrollTo(0,0);
  fly.style.display=page==="home"?"block":"none";requestAnimationFrame(()=>{ind();measure()});setTimeout(measure,300);applySeo((isP||wk||h==="about"||PG.includes(h))?h:"home")}
 addEventListener("hashchange",route);addEventListener("resize",ind);

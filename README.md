@@ -22,19 +22,15 @@ The root `vercel.json` sets the static output directory, trailing-slash behavior
 
 ## Forms
 
-The contact form submits to the Formspree endpoint `https://formspree.io/f/xzerjdyv`. Testimonial submissions use the Senja form at `https://senja.io/p/charandzins/r/testimonials`, embedded on the Testimonials page. The embedded form loads only when that page is opened; a link is available if the embed does not load.
+The contact form submits to the Formspree endpoint `https://formspree.io/f/xzerjdyv`. The Testimonials page links to the Senja submission form at `https://senja.io/p/charandzins/r/testimonials`.
 
 ## Testimonials
 
-The Senja form collects the contributor's testimonial in Senja. It does not automatically sync submissions to this static website. To review and publish a testimonial:
+The Testimonials page displays the Senja widget and links to the submission form; it does not embed the form itself. The homepage uses a separate scrolling Senja widget and keeps it hidden until at least three entries in `public/testimonials.js` have `published: true`.
 
-1. Open the Testimonials page on the website, or share the [Senja testimonial form](https://senja.io/p/charandzins/r/testimonials) directly with a client.
-2. The client submits their testimonial through Senja. If the embedded form is unavailable, they can open the same form in a new tab.
-3. Review the submission in Senja and confirm you have permission to publish it.
-4. Add the approved review to `public/testimonials.js`. Use `q` for the testimonial text, `n` for the contributor's name, and `r` for their role/company. You can also add `l` for a profile URL and `p` for a profile-photo URL. Set `published: true`.
-5. Commit and push the update so Vercel deploys it. The review will then appear on the site.
+Review and approve submissions in Senja. Both Senja widgets currently use a pinned/curated review source, so add approved reviews to the appropriate widget in Senja for them to appear there. To unlock the homepage widget, also add at least three approved entries to `public/testimonials.js` with `published: true`, then commit and push the update so Vercel deploys it. Optional fields in that file are `l` for a profile URL and `p` for a profile-photo URL.
 
-The testimonial cards and homepage ticker remain hidden until at least three entries in `public/testimonials.js` have `published: true`. The two existing sample entries are drafts (`published: false`); replace them with real, approved testimonials before publishing.
+Auto-approval is currently disabled in Senja, so new submissions remain subject to your approval. The two sample entries in `public/testimonials.js` are drafts (`published: false`); replace them with real, approved testimonials before publishing.
 
 ## SEO after deployment
 
